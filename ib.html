@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ibtechnologieshop.com</title>
+  <link rel="stylesheet" href="ib.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      
+        <header class="header-flex">
+  <div class="header-left">
+    <img src="Projet Supprimer un arrière-plan.png" alt="Logo IB Technologie" class="logo">
+    <br><span class="site-title">IB Technology</span>
+
+       
+      </div>
+          <br><span class="site-title"></span>
+      <nav>
+        <ul>
+          <li><button onclick="location.href='#accueil'">Accueil</button></li>
+          <li><button onclick="location.href='#a-propos'">À propos</button></li>
+          <li><button onclick="location.href='#produits'">Produits</button></li>
+          <li><button onclick="location.href='#services'">Services</button></li>
+          <li><button onclick="location.href='#temoignages'">Témoignages</button></li>
+          <li><button onclick="location.href='#contact'">Contact</button></li>
+        </ul>
+      </nav>
+      <button onclick="toggleDarkMode()" class="btn dark-toggle">🌙 Mode Sombre</button>
+    </div>
+  </header>
+
+  <nav class="enn">
+  <section id="accueil" class="hero slide-in">
+
+    <!-- VIDÉO DE FOND -->
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="Introducing iPhone 16 Pro  Apple - Apple (1080p, h264).mp4" type="video/mp4">
+      Votre navigateur ne supporte pas la vidéo HTML5.
+    </video>
+
+    <!-- CONTENU PAR-DESSUS -->
+    <div class="hero-content">
+      <h2><span id="welcome-text"></span></h2>
+      <p> Votre boutique spécialisée en téléphones, ordinateurs et accessoires à Abidjan.</p>
+      <br>
+      <a href="#produits" class="btn">Voir nos produits</a>
+    </div>
+
+  </section>
+</nav>
+
+
+
+  <section id="a-propos" class="slide-in">
+    <div class="apropos-box">
+      <h2>À PROPOS DE NOUS </h2>
+      <p>IB Technology est une entreprise ivoirienne spécialisée dans la vente d’équipements électroniques, téléphones, ordinateurs et plus encore.</p>
+    <p>
+    Depuis notre lancement, nous nous engageons à offrir une expérience client fiable, honnête et professionnelle. Notre objectif est de devenir un acteur incontournable de la tech en Côte d’Ivoire.
+  </p>
+     
+
+    </div>
+  </section>
+
+  <br><section id="produits" class="slide-in">
+
+     <h2>NOS PRODUITS</h2>
+    <div class="produits-container" id="produits-container">
+      <div class="produit">
+        <img src="imacnew.jpg" alt="NOS PC">
+       <br> <p class="nom-produit">IMAC </p>
+       <br> <p class="prix-produit"> IMAC M1 256 Go:900 000 F
+         <br>IMAC M1 512 Go :1 000 000 F
+        <br>IMAC M3 :1 100 000 F
+       </p>
+      </div>
+
+      <div class="produit">
+        <img src="galaxy brook.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">ORDINATEUR GALXY BOOK 4 I7</p>
+        <br><p class="prix-produit">512 Go 16:580 000 F</p>
+      </div>
+
+      <div class="produit">
+        <img src="surface pro X.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">MICROSOFT SURFACE PRO X</p>
+        <br><p class="prix-produit"> 256 /8 Go:650 000 F 
+          <br> PRO 9 256/8 Go :750 000 F
+           <br> PRO 10 256/16 Go :860 000 F
+           <br> PRO 10 512/16 Go :1 100 000 F
+           <br> SMART DRAGON 256/16 Go:900 000 F
+           <br> SMART DRAGON 512/16 Go:1 000 000 F
+           <br> SMART DRAGON 1T/16 :1 150 000 F
+        </p>
+      </div>
+
+      <div class="produit">
+        <img src="lenovo.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">ORDINATEUR LENOVO CORE I5 10 TH GEN</p>
+        <br><p class="prix-produit"> 14 POUCES,512 /16 Go :520 000 F</p>
+      </div>
+
+
+      <div class="produit">
+        <img src="mac book pro.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">MAC BOOK PRO M4 </p>
+        <br><p class="prix-produit"> 512 /32 Go de RAM :1 350 000 F
+          <br> 1 tera 48 Go de RAM:2 000 000 F
+        </p>
+      </div>
+
+      <div class="produit">
+        <img src="MAcbook air pro.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">MACBOOK AIR </p>
+        <br><p class="prix-produit">M2 258/8 Go de RAM :720 000 F
+          <br> M2 512/16 Go de RAM:790 000 F
+          <br> M3 256/16 Go de RAM:760 000 F
+           <br>M4 256/16 Go de RAM:820 000 F
+           <br> M4 512 /16 Go de RAM:900 000 F
+        </p>
+      </div>
+
+      <div class="produit">
+        <img src="pc hp.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">ORDINATEUR HP CORE I7 8TH GEN</p>
+        <br><p class="prix-produit">1 tera ,16 Go de RAM ,casi neuf :280 000 F</p>
+      </div>
+
+            <div class="produit">
+        <img src="motion.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">ORDINATEUR HP GRAND ECRAN</p>
+        <br><p class="prix-produit"> 23,8 pouces:130 000 F</p>
+      </div>
+
+
+          <div class="produit">
+        <img src="delll.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">ORDINATEUR DELL CORE I5 CASI NEUF</p>
+        <br><p class="prix-produit"> 512 Go 16: 280 000 F</p>
+        </div>
+
+       
+         
+          <div class="produit">
+        <img src="acer.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">ORDINATEUR CHROME ACER  </p>
+        <br><p class="prix-produit">   32 GO 4 Go de RAM:130 000 F</p>
+      </div>
+
+       
+          <div class="produit">
+        <img src="elite book.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">ORDINATEUR HP ELITEBOOK I5 CASI NEUF</p>
+        <br><p class="prix-produit">1 T 16 Go de RAM:280 000F
+          <br> 512 Go 8Go de RAM:260 000 F
+           <br> 256 Go 8Go de RAM:230 000 F
+
+        </p>
+      </div>
+
+
+        
+          <div class="produit">
+        <img src="clavier.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">CLAVIER PC GAMER</p>
+        <br><p class="prix-produit">25 000 F</p>
+      </div>
+
+      <div class="produit">
+        <img src="IPHONE 16pro max.jpg" alt="iPhone 13">
+       <br> <p class="nom-produit">IPHONE 16 PRO </p>
+        <br><p class="prix-produit">16PRO 256 Go:510 000 F 
+          <br>16 PRO PLUS:560 000 F
+        </p>
+      </div>
+      <div class="produit">
+        <img src="Iphone 166.jpg" alt="N">
+        <br><p class="nom-produit">IPHONE 16</p>
+        <br><p class="prix-produit"> 470 000 F</p>
+      </div>
+
+      <div class="produit">
+        <img src="google pixenl kkk.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">GOOGLE PIXEL </p>
+        <br><p class="prix-produit">  9 SIMPLE :400 000 F
+          <br> 9 PRO:500 000 F
+          <br>  7 PRO:370 000 F
+          <br> 9A PRO:350 000 F
+        </p>
+      </div>
+
+      <div class="produit">
+        <img src="iphone 15.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">IPHONE 15</p>
+        <br><p class="prix-produit">365 000 F</p>
+      </div>
+
+      <div class="produit">
+        <img src="techno.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">TECHNO CAMON 40 PRO</p>
+        <br><p class="prix-produit"> 256 Go:150 000 F</p>
+      </div>
+
+
+      <div class="produit">
+        <img src="flip 6.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">GALAXY FLIP 6</p>
+        <br><p class="prix-produit">256 Go:450 000 F</p>
+      </div>
+
+
+      <div class="produit">
+        <img src="samsung 6.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">SAMSUNG Z FOLD 6 SM</p>
+        <br><p class="prix-produit">256 Go 12 :750 000 F,512 Go:850 000 F
+          <br> FOLD 5 256 Go 12:500 000 F
+          <br> FOLD 4 256 Go 12:400 000 F
+          <br> FOLD 3 256 Go 12:320 000 F
+          <br> FOLD 7 256 Go 12:1 100 000 F
+          <br> FOLD 7 512 Go 12:1 200 000 F
+        </p>
+      </div>
+
+
+
+
+     
+      <div class="produit">
+        <img src="PS5.jpg" alt="iPad Air">
+        <br><p class="nom-produit">PLAYSTATION 5 SLIM</p>
+        <br><p class="prix-produit"> 380 000 F</p>
+      </div>
+      <div class="produit">
+        <img src="air ods.jpg" alt="AirPods Pro">
+        <br><p class="nom-produit">AIRPODS 4</p>
+        <br><p class="prix-produit">140 000 F</p>
+      </div>
+      <div class="produit">
+        <img src="ni.jpg" alt="Smartwatch">
+        <br><p class="nom-produit">APPLE WATCH</p>
+        <br><p class="prix-produit"> Serie 10 ,41mm:240 000 F 
+          <br> Serie 10 ,45mm:240 000 F 
+          <br> Serie ULTRA :520 000 F 
+        </p>
+
+      </div>
+      <div class="produit">
+        <img src="cfa3b1325ec769b78597114ce8d6af2e.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">GALAXY TAB </p>
+        <br><p class="prix-produit"> TAB S9,128 Go:360 000 F
+          <br> TAB S9 PLUS:450 000 F
+          <br>  TAB S10 PLUS:500 000 F
+        </p>
+      </div>
+
+      
+      <div class="produit">
+        <img src="aplle ipad.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">IPAD </p>
+        <br><p class="prix-produit">PRO M2 A28:600 000 F
+        <br> M4 11+ 256 Go:670 000 F, M4 12+ PLUS 256 Go:800 000 F/ 512 Go:950 000 F
+          
+        </p>
+      </div>
+      <div class="produit">
+        <img src="meta quest.png" alt="Tablette Samsung">
+        <br><p class="nom-produit">META QUEST 2</p>
+        <br><p class="prix-produit">128 Go:300 000 F</p>
+      </div>
+       <div class="produit">
+        <img src="pS4.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">PLAYSTATION 4</p>
+        <br><p class="prix-produit">200 000 F</p>
+      </div>
+
+
+       <div class="produit">
+        <img src="Ps5 pro.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">PLAYSTATION 5 PRO</p>
+        <br><p class="prix-produit">550 000 F</p>
+      </div>
+
+       <div class="produit">
+        <img src="xbox.png" alt="Tablette Samsung">
+        <br><p class="nom-produit">XBOX ONE X</p>
+        <br><p class="prix-produit">300 000 F</p>
+      </div>
+
+      <div class="produit">
+        <img src="nintendo switch.png" alt="Tablette Samsung">
+        <br><p class="nom-produit">NINTENDO SWITCH</p>
+        <br><p class="prix-produit">200 000 F</p>
+      </div>
+
+      
+      <div class="produit">
+        <img src="playsatation potal.png" alt="Tablette Samsung">
+        <br><p class="nom-produit">PLAYSTATION PORTAL </p>
+        <br><p class="prix-produit"> psp :240 000 </p>
+        <br>psp pro :290 000 F
+      </div>
+
+      <div class="produit">
+        <img src="ggng.png" alt="Tablette Samsung">
+        <br><p class="nom-produit">G920</p>
+        <br><p class="prix-produit">260 000 F</p>
+      </div>
+
+
+      <div class="produit">
+        <img src="xboxffff.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit"> BACKBONE XBOX</p>
+        <br><p class="prix-produit">80 000 F</p>
+      </div>
+
+       <div class="produit">
+        <img src="one.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">BACKBONE PLAYSTATION</p>
+        <br><p class="prix-produit"> 80 000 F</p>
+      </div>
+
+     
+      
+      <div class="produit">
+        <img src="manette ps5.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">MANETTE PS5</p>
+        <br><p class="prix-produit">45 000 F</p>
+      </div>
+      
+      <div class="produit">
+        <img src="manetteps4.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">MANETTE PS4</p>
+        <br><p class="prix-produit">25 000 F</p>
+      </div>
+      
+      <div class="produit">
+        <img src="xbox manette.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">MANETTE XBOX</p>
+        <br><p class="prix-produit">40 000 F</p>
+      </div>
+
+      <div class="produit">
+        <img src="nin ma.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">MANETTE NINTENDO SWITCH</p>
+        <br><p class="prix-produit"> Deux en 1:45 000 F</p>
+      </div>
+
+
+      <div class="produit">
+        <img src="casque pure bass.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit"> CASQUE JBL PURE BASS</p>
+        <br><p class="prix-produit">cfa</p>
+      </div>
+
+      
+      <div class="produit">
+        <img src="jnn.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">JBL PULSE 4</p>
+        <br><p class="prix-produit">135 000 F</p>
+      </div>
+
+
+
+      <div class="produit">
+        <img src="jbl flip.png" alt="Tablette Samsung">
+        <br><p class="nom-produit">JBL FLIP 6</p>
+        <br><p class="prix-produit">60 000 F</p>
+      </div>
+
+       <div class="produit">
+        <img src="84f4d3caf4af6cf0d64a727e671e6afc.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">HAUT PARLEUR ONIX STUDIO </p>
+        <br><p class="prix-produit"> ONIX 8:180 000 F
+          <br> ONIX 7:165 000 F
+        </p>
+      </div>
+
+    
+
+     
+      <div class="produit">
+        <img src="imprimante.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">IMPRIMANTE PORTABLE</p>
+        <br><p class="prix-produit"> 30 000 F (avec deux bobines) </p>
+      </div>
+
+      <div class="produit">
+        <img src="apple tv.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">APPLE TV</p>
+        <br><p class="prix-produit">64 Go:110 000 F
+          <br> 128 Go :140 000 F
+        </p>
+      </div>
+
+      
+      <div class="produit">
+        <img src="mi tv.jpg" alt="Tlo ">
+        <br><p class="nom-produit">MI STICK TV</p>
+        <br><p class="prix-produit">35 000 F
+          <br>4K:40 000 
+          <br> MI BOX :45 000 F
+        </p>
+        </div>
+
+      <div class="produit">
+        <img src="home pod.jpg" alt="Tnnbb">
+        <br><p class="nom-produit">HOME POD SIMPLE</p>
+        <br><p class="prix-produit"> 330 000 F
+          <br> MINI :90 000 F
+        </p>
+      </div>
+
+      
+
+      <div class="produit">
+        <img src="wifi.jpg" alt="Tablette Samsung">
+        <br><p class="nom-produit">PARTAGE WIFI </p>
+        <br><p class="prix-produit">20 000 F</p>
+      </div>
+
+      <div class="produit">
+        <img src="lol.jpg" alt="C,fkg">
+        <br><p class="kdjjd">CAMERA DE SURVEILLANCE XIAOMI </p>
+       <br> <p class="prix-produit">C300 2K:40 000 F
+        <br>360 HOME 2KPRO: 50 000 F
+       </p>
+      </div>
+
+      <div class="produit">
+        <img src="fc25.jpg" alt="Coque de téléphone">
+        <br><p class="kdjjd"> CD JEUX VIDEOS</p>
+       <br> <p class="prix-produit"> 40 000F </p>
+      </p>
+      </div>
+
+
+      <div class="produit">
+        <img src="klckld.jpg" alt="Accessoires divers">
+        <br><p class="nom-produit">POUR VOIR PLUS VENEZ EN BOUTIQUE   </p>
+        <br><p class="prix-produit"> </p>
+      </div>
+      </div>
+
+      
+
+ 
+  <section id="services" class="services-section">
+  <div class="services-box">
+    <h1 class="section-title"> NOS SERVICES</h1>
+    <div class="services-grid">
+      <div class="service-card">
+        <span></span>
+        <h3>Vente en gros</h3>
+        <p>Téléphones de dernière génération à prix compétitifs.</p>
+      </div>
+      <div class="service-card">
+        <span></span>
+        <h3>Réparation</h3>
+        <p>Interventions rapides pour téléphones et tablettes.</p>
+      </div>
+      <div class="service-card">
+        <span></span>
+        <h3>Accessoires</h3>
+        <p>Casques, chargeurs, gadgets, protections, etc.</p>
+      </div>
+      <div class="service-card">
+        <span></span>
+        <h3>Livraison</h3>
+        <p>Recevez vos produits rapidement, partout à Abidjan.</p>
+      </div>
+    </div>
+    <div class="services-message">
+       Pour toute demande spécifique, contactez-nous pour un devis personnalisé !
+    </div>
+  </div>
+</section>
+
+
+  <section id="temoignages" class="slide-in">
+    <h2>CE QUE DISENT NOS CLIENTS</h2>
+    <div class="temoignages-container">
+      <div class="temoignage">
+        <p>"Service rapide et téléphones de qualité. Merci IB Technologie !" – Aïcha K.</p>
+      </div>
+      <div class="temoignage">
+        <p>"Mon téléphone a été réparé en 24h. Équipe professionnelle !" – Kouadio M.</p>
+      </div>
+      <div class="temoignage">
+        <p>"Livraison à Yopougon sans souci. Je recommande !" – Mariam D.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="slide-in">
+    <h2>Contactez-nous
+      <br>cliquez ici
+    </h2>
+    <div class="contact-socials">
+      <a href="https://wa.me/2250706115403" target="_blank" class="social-btn whatsapp">
+        <img src="logo-whatsapp-png-46043.png" alt="WhatsApp" class="social-logo">
+      </a>
+    </div>
+  </section>
+
+  <section id="boutiques" class="slide-in">
+    <div class="boutiques-outer-box">
+      <div class="boutiques-box">
+        <h2>NOS DIFFERENTES BOUTIQUES
+        </h2>
+        <ul class="boutiques-list">
+          <br><li><strong>Ib technologie angre </strong>  </li>
+          <br><li><strong>Ib technologie Treicheville </strong> </li>
+          <br> <li><strong>Ib technologie Macory</strong> </li>
+        </ul>
+        <div class="boutiques-message">
+          Retrouvez-nous dans nos boutiques pour découvrir tous nos produits et bénéficier de conseils personnalisés !
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="annonce" class="slide-in">
+    <div class="annonce-box">
+      <h2>🎉 Promotion du mois !</h2>
+      <p>
+        Profitez de -10% sur tous les accessoires et jusqu’à -15% sur nos telephones.<br>
+        Offre valable jusqu’au 31 août 2025 dans toutes nos boutiques !
+      </p>
+    </div>
+  </section>
+
+ 
+
+
+  <footer>
+    <p>&copy; 2025 PRUNELLE ZAKEI - Tous droits réservés</p>
+    <br><p>contactez nous au +225 0706115403
+      <br>+225  0503094138
+      <br>+225  0703777755
+
+
+         et Suivez-nous :
+      <a href="https://www.facebook.com/share/1ArXXLYZpo/?mibextid=wwXIfr">Facebook</a> |
+      <a href="https://www.instagram.com/ib_technology_officiel?igsh=MXlhZ3Z5bHV6cWtk">Instagram</a>
+       <a href="https://www.tiktok.com/@ibtechnologyofficiel?_t=ZM-8yU09YZDmAH&_r=1">tiktok</a>
+    </p>
+  </footer>
+
+  <script>
+    // Slide-in au scroll
+    function showOnScroll() {
+      const elements = document.querySelectorAll('.slide-in');
+      elements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.classList.add('visible');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', showOnScroll);
+    window.addEventListener('load', showOnScroll);
+
+    // Mode sombre
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark-mode');
+    }
+
+    // Effet d’écriture du texte d’accueil
+    const text = "Bienvenue chez IB Technology";
+    const speed = 80;
+    let i = 0;
+
+    window.addEventListener('load', () => {
+      function typeWriter() {
+        if (i < text.length) {
+          document.getElementById("welcome-text").textContent += text.charAt(i);
+          i++;
+          setTimeout(typeWriter, speed);
+        }
+      }
+      typeWriter();
+    });
+
+    // Animation au clic sur un produit
+    document.querySelectorAll('.produit').forEach(function(prod) {
+      prod.addEventListener('click', function() {
+        prod.style.transform = 'scale(1.12) rotate(-2deg)';
+        setTimeout(function() {
+          prod.style.transform = '';
+        }, 300);
+      });
+    });
+
+    // Voir plus produits
+    document.getElementById('voir-plus').onclick = function() {
+      document.querySelectorAll('.produit.hidden').forEach(function(prod) {
+        prod.style.display = 'flex';
+      });
+      this.style.display = 'none';
+    };
+
+
+
+  const video = document.getElementById('navVideo');
+
+  video.addEventListener('loadedmetadata', () => {
+    // S'assurer que la vidéo est assez longue
+    if (video.duration > 120) {
+      video.currentTime = 120; // Démarrer à 2 minutes
+    }
+
+    video.play(); // Démarrer la lecture
+  });
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </script>
+</body>
+</html>
